@@ -625,7 +625,7 @@ bool XMLUtil::ToBool( const char* str, bool* value )
 {
     int ival = 0;
     if ( ToInt( str, &ival )) {
-        *value = (ival==0) ? false : true;
+        *value = (ival != 0);
         return true;
     }
     static const char* TRUE_VALS[] = { "true", "True", "TRUE", 0 };
